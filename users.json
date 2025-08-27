@@ -1,0 +1,14 @@
+[
+  {
+    "email": "sssuvarna2006@gmail.com",
+    "password": "123456",
+    "role": "superadmin"
+  },
+  {
+    "email": "somu.g2006@gmail.com",
+    "password": "654321",
+    "role": "client",
+    "uniqueId": null,
+    "place": null
+  }
+]

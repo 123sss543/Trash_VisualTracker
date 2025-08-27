@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "location": "Benz Circle",
+    "fillPercent": 100,
+    "weightKg": 12.8,
+    "status": "cleaned",
+    "lastUpdated": "2025-08-23T18:57:04.180Z"
+  },
+  {
+    "id": 2,
+    "location": "MG Road",
+    "fillPercent": 98,
+    "weightKg": 10.7,
+    "status": "cleaned",
+    "lastUpdated": "2025-08-23T18:57:06.105Z"
+  }
+]
